@@ -3,3 +3,6 @@ onlyBuiltDependencies:
   - esbuild
   - oxc-resolver
   - vue-demi
+
+overrides:
+  '@dbase-core/ui': link:../../work/smartdbase/DBase-FE/packages/Core/ui

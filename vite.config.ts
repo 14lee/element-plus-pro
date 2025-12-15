@@ -7,7 +7,6 @@ import { NaiveUiResolver, ElementPlusResolver } from 'unplugin-vue-components/re
 import ElementPlus from 'unplugin-element-plus/vite'
 import vueJsx from '@vitejs/plugin-vue-jsx'
 import { URL, fileURLToPath } from 'node:url';
-import VueMacros from 'vue-macros/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -17,13 +16,8 @@ export default defineConfig({
     },
   },
   plugins: [
-    VueMacros({
-      plugins: {
-        vue: vue(),
-        vueJsx: vueJsx()
-      }
-    }),
-    // vue(),
+    vue(),
+    vueJsx(),
     tailwindcss(),
     AutoImport({
       resolvers: [ElementPlusResolver(), NaiveUiResolver()],
@@ -32,6 +26,5 @@ export default defineConfig({
       resolvers: [ElementPlusResolver(), NaiveUiResolver()],
     }),
     ElementPlus({}),
-    // vueJsx(),
   ],
 });

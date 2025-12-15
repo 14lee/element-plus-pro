@@ -1,1 +1,1 @@
-export * as Pro from './index.parts';
+export * as Pro from './index.parts'

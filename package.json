@@ -1,37 +1,41 @@
 {
   "name": "vite-vue-typescript-starter",
-  "private": true,
-  "version": "0.0.0",
   "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.15.0+sha512.486ebc259d3e999a4e8691ce03b5cac4a71cbeca39372a9b762cb500cfdf0873e2cb16abe3d951b1ee2cf012503f027b98b6584e4df22524e0c7450d9ec7aa7b",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "lint": "eslint src/**/*.{ts,tsx,vue} --fix"
   },
   "dependencies": {
     "@anthropic-ai/claude-code": "^1.0.107",
+    "@dbase-core/ui": "link:../../work/smartdbase/DBase-FE/packages/Core/ui",
     "@element-plus/icons-vue": "^2.3.2",
     "@tailwindcss/vite": "^4.1.12",
     "@vitejs/plugin-vue-jsx": "^5.1.1",
     "@vueuse/core": "^13.9.0",
-    "element-plus": "^2.11.1",
+    "element-plus": "2.11.9",
     "es-toolkit": "^1.39.10",
     "tailwindcss": "^4.1.12",
-    "vue": "^3.5.19",
+    "vue": "^3.5.25",
     "vue-router": "^4.5.1"
   },
   "devDependencies": {
+    "@antfu/eslint-config": "^6.7.1",
     "@types/node": "^22.18.1",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vue/tsconfig": "^0.8.1",
+    "eslint": "^9.39.2",
     "naive-ui": "^2.42.0",
+    "sass": "^1.96.0",
     "typescript": "~5.8.3",
     "unplugin-auto-import": "^20.1.0",
     "unplugin-element-plus": "^0.10.0",
     "unplugin-vue-components": "^29.0.0",
     "vite": "^7.1.3",
-    "vue-macros": "3.0.0-beta.22",
     "vue-tsc": "^3.0.6"
-  },
-  "packageManager": "pnpm@10.15.0+sha512.486ebc259d3e999a4e8691ce03b5cac4a71cbeca39372a9b762cb500cfdf0873e2cb16abe3d951b1ee2cf012503f027b98b6584e4df22524e0c7450d9ec7aa7b"
+  }
 }
